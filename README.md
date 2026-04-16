@@ -37,4 +37,4 @@ Use the provided Dockerfile for containerized deployment.
 
 ## License
 
-[Add license]
+MIT
