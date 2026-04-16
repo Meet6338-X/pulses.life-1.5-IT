@@ -1,0 +1,29 @@
+2026-04-16 09:24:09.330 | INFO     | __main__:chat:41 - Received chat request: text='hi...', image=None
+2026-04-16 09:24:09.330 | INFO     | __main__:chat:86 - Generating response...
+2026-04-16 09:24:24.242 | INFO     | __main__:chat:90 - Generated response: 'Hello! How can I help you today?...'
+2026-04-16 09:38:07.010 | INFO     | __main__:chat:41 - Received chat request: text='i m having chest pain...', image=None
+2026-04-16 09:38:07.010 | INFO     | __main__:chat:86 - Generating response...
+2026-04-16 09:41:05.687 | INFO     | __main__:chat:90 - Generated response: '<unused94>thought
+Thinking Process:
+
+1.  **Identif...'
+2026-04-16 09:55:31.624 | INFO     | __main__:chat:41 - Received chat request: text='i m having a chest pain...', image=None
+2026-04-16 09:55:31.639 | INFO     | __main__:chat:86 - Generating response...
+2026-04-16 09:56:20.366 | INFO     | __main__:chat:94 - Generated response: 'thought
+Thinking Process:
+
+1.  **Identify the core...'
+2026-04-16 09:58:36.413 | INFO     | __main__:chat:41 - Received chat request: text='what's the problem...', image=hdbdshf.jpg
+2026-04-16 09:58:36.431 | INFO     | __main__:chat:86 - Generating response...
+2026-04-16 10:00:52.659 | INFO     | __main__:chat:94 - Generated response: 'Based on the chest X-ray image, here are some obse...'
+2026-04-16 10:43:14.773 | INFO     | __main__:chat:41 - Received chat request: text='...', image=WhatsApp Image 2026-04-16 at 10.42.43 AM.jpeg
+2026-04-16 10:44:34.829 | INFO     | __main__:chat:41 - Received chat request: text='what's the problem diagnosis...', image=WhatsApp Image 2026-04-16 at 10.42.43 AM.jpeg
+2026-04-16 10:44:34.832 | INFO     | __main__:chat:86 - Generating response...
+2026-04-16 10:47:26.442 | INFO     | __main__:chat:94 - Generated response: 'Based on the chest X-ray image, here's a potential...'
+2026-04-16 20:30:04.845 | INFO     | __main__:chat:41 - Received chat request: text='how can i cook maggi step by step process...', image=None
+2026-04-16 20:30:04.845 | INFO     | __main__:chat:86 - Generating response...
+2026-04-16 20:33:33.023 | INFO     | __main__:chat:94 - Generated response: 'thought
+Here's a thinking process for generating t...'
+2026-04-16 20:34:51.365 | INFO     | __main__:chat:41 - Received chat request: text='what's the proble m...', image=WhatsApp Image 2026-04-16 at 10.42.43 AM.jpeg
+2026-04-16 20:34:51.383 | INFO     | __main__:chat:86 - Generating response...
+2026-04-16 20:41:49.547 | INFO     | __main__:chat:94 - Generated response: 'Based on the chest X-ray image you sent, here's a ...'
